@@ -3,45 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de Privacidade · Publicador edicao-videos</title>
+<title>Política de Privacidade · Reelpost</title>
+<meta name="description" content="Reelpost: ferramenta pessoal de Luiz Felipe Borges para publicar os próprios vídeos nos próprios canais do YouTube.">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 <main>
 <h1>Política de Privacidade</h1>
-<p>Última atualização: 12 de dezembro de 2026.</p>
+<p class="sub">Reelpost · última atualização: 12 de dezembro de 2026.</p>
 
-<p>Esta política descreve como o Publicador edicao-videos (“a ferramenta”), mantido por Luiz Felipe Borges, trata os dados das contas Google e do YouTube que o autorizam.</p>
+<p>Esta política descreve como o Reelpost (“a ferramenta”), mantido por Luiz Felipe Borges, acessa, usa, guarda e exclui dados. Usar a ferramenta exige aceitar esta política: o comando de autorização mostra este link e só segue depois do aceite.</p>
+
+<h2>Serviços de API do YouTube e do Google</h2>
+<p>A ferramenta usa os <strong>Serviços de API do YouTube</strong>. Ao autorizá-la, você concorda com os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>. O tratamento de dados pelo Google segue a <a href="http://www.google.com/policies/privacy">Política de Privacidade do Google</a>. O uso e a transferência de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
 
 <h2>Quem usa</h2>
-<p>A ferramenta é de uso pessoal. Só as contas Google do próprio titular a autorizam, para administrar os canais do YouTube dele.</p>
+<p>A ferramenta é de uso pessoal. Só as contas Google do próprio titular a autorizam, e só para os canais do YouTube dele.</p>
 
 <h2>Dados acessados</h2>
 <p>Com as permissões <code>youtube</code> e <code>youtube.upload</code>, concedidas na tela de consentimento do Google, a ferramenta acessa:</p>
 <ul>
-<li>identificador, nome e identificador público (@) dos canais autorizados;</li>
-<li>vídeos, miniaturas, metadados (título, descrição, tags, categoria, privacidade, agendamento) e status de processamento dos vídeos desses canais;</li>
+<li>identificador, nome, identificador público (@) e contagens públicas dos canais autorizados;</li>
+<li>vídeos, miniaturas, metadados (título, descrição, tags, categoria, idioma, privacidade, agendamento) e status de processamento dos vídeos desses canais;</li>
 <li>playlists desses canais e os itens delas.</li>
 </ul>
-<p>A ferramenta não acessa e-mails, contatos, comentários de terceiros, dados de pagamento nem informações de outras contas.</p>
+<p>A ferramenta não acessa e-mails, contatos, comentários, dados de pagamento nem informações de outras contas ou canais.</p>
 
-<h2>Como os dados são usados</h2>
-<p>Os dados são usados apenas para executar o que o titular pede: enviar e atualizar os próprios vídeos, consultar o status deles e organizar playlists. Não há publicidade, criação de perfil, venda, cessão nem compartilhamento com terceiros, e os dados não são usados para treinar modelos de inteligência artificial.</p>
-<p>O uso e a transferência de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+<h2>Como os dados são usados e compartilhados</h2>
+<p>Os dados são usados apenas para executar o que o titular pede: enviar e atualizar os próprios vídeos, consultar o status deles e organizar playlists. Toda ação de escrita (envio, alteração de metadados, mudança de privacidade, playlist) é identificada antes e só acontece com confirmação expressa do titular. A ferramenta nunca muda a privacidade de um vídeo sem esse pedido.</p>
+<p>Compartilhamento: os pedidos e as respostas (por exemplo, título, descrição e status de um vídeo) passam pelo assistente de IA que o titular usa para operar a ferramenta (Claude, da Anthropic) e pela infraestrutura privada do titular, que inclui um túnel da Cloudflare. Os dados não são vendidos, cedidos nem usados para publicidade, criação de perfil ou treinamento de modelos de IA.</p>
 
-<h2>Armazenamento e segurança</h2>
-<p>A ferramenta guarda apenas o token de autorização de cada canal, criptografado num cofre de segredos da infraestrutura privada do titular, sem acesso público. Os metadados consultados não são armazenados além do necessário para responder ao pedido. Os arquivos de vídeo ficam no computador do titular e são enviados diretamente ao YouTube.</p>
+<h2>Conteúdo de terceiros, anúncios e cookies</h2>
+<p>A ferramenta não exibe anúncios nem permite que terceiros sirvam conteúdo. Nem ela nem este site colocam cookies ou tecnologias semelhantes, nem coletam informações dos dispositivos dos usuários. A única coisa lida do computador do titular é o arquivo de vídeo ou miniatura que ele escolhe enviar. O site é hospedado no GitHub Pages, que pode registrar dados técnicos de acesso (como o endereço IP) conforme a política do GitHub.</p>
 
-<h2>Retenção e exclusão</h2>
-<p>O token de um canal é mantido enquanto o titular quiser publicar nele. O acesso pode ser revogado a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>; um token revogado deixa de funcionar imediatamente e é removido do cofre.</p>
+<h2>Armazenamento e retenção</h2>
+<ul>
+<li><strong>Tokens de autorização:</strong> um por canal, criptografados num cofre de segredos da infraestrutura privada do titular, sem acesso público. Ficam guardados enquanto o titular quiser publicar no canal.</li>
+<li><strong>Dados da API:</strong> a ferramenta não mantém cópia. Cada resposta é consultada na hora e descartada. Registros que o titular faça dos próprios vídeos publicados (como o link do vídeo) são atualizados ou apagados em até 30 dias.</li>
+<li><strong>Arquivos de vídeo:</strong> ficam no computador do titular e vão direto ao YouTube, sem passar pelo servidor da ferramenta.</li>
+</ul>
 
-<h2>Serviços do YouTube e do Google</h2>
-<p>A ferramenta usa os Serviços de API do YouTube. Ao autorizá-la, você concorda com os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>. O tratamento de dados pelo Google segue a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+<h2>Revogação e exclusão de dados</h2>
+<p>Além do procedimento normal de exclusão descrito abaixo, você pode revogar o acesso da ferramenta aos seus dados a qualquer momento na página de configurações de segurança do Google: <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.</p>
+<p>Procedimento de exclusão: o comando <code>vh.ps1 reelpost revogar</code> revoga o token no Google e o apaga do cofre na hora. Você também pode pedir a exclusão dos dados guardados abrindo uma issue em <a href="https://github.com/Borges360/reelpost-site/issues">github.com/Borges360/reelpost-site</a>. A exclusão acontece o quanto antes, em até 7 dias. O mesmo vale quando o acesso é revogado pela página do Google.</p>
+<p>Excluir os dados guardados pela ferramenta não afeta nada que esteja no YouTube. Para apagar vídeos, playlists ou o canal, use o YouTube ou o <a href="https://studio.youtube.com">YouTube Studio</a>.</p>
 
 <h2>Contato</h2>
-<p>Dúvidas sobre esta política: abra uma issue em <a href="https://github.com/Borges360/publicador-edicao-videos">github.com/Borges360/publicador-edicao-videos</a>.</p>
-
-<p><a href="index.html">Início</a> · <a href="termos.html">Termos de Serviço</a></p>
+<p>Dúvidas ou reclamações sobre estas práticas de privacidade: abra uma issue em <a href="https://github.com/Borges360/reelpost-site/issues">github.com/Borges360/reelpost-site/issues</a>.</p>
+<nav><a href="index.html">Início</a> · <a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Serviço</a> · <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a> · <a href="https://security.google.com/settings/security/permissions">Revogar acesso</a></nav>
 </main>
 </body>
 </html>
