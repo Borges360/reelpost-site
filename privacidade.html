@@ -21,16 +21,17 @@
 <p>A ferramenta é de uso pessoal. Só as contas Google do próprio titular a autorizam, e só para os canais do YouTube dele.</p>
 
 <h2>Dados acessados</h2>
-<p>Com as permissões <code>youtube</code> e <code>youtube.upload</code>, concedidas na tela de consentimento do Google, a ferramenta acessa:</p>
+<p>As permissões abaixo são concedidas na tela de consentimento do Google, uma vez por canal. Elas cobrem o que a ferramenta faz hoje e o que pode passar a fazer sem nova autorização; cada função nova continua sujeita a esta política.</p>
 <ul>
-<li>identificador, nome, identificador público (@) e contagens públicas dos canais autorizados;</li>
-<li>vídeos, miniaturas, metadados (título, descrição, tags, categoria, idioma, privacidade, agendamento) e status de processamento dos vídeos desses canais;</li>
-<li>playlists desses canais e os itens delas.</li>
+<li><code>youtube</code>, <code>youtube.readonly</code> e <code>youtube.force-ssl</code>: identificador, nome, identificador público (@) e contagens públicas dos canais autorizados; vídeos, miniaturas, metadados (título, descrição, tags, categoria, idioma, privacidade, agendamento) e status de processamento; playlists e seus itens; legendas; comentários dos vídeos do próprio canal, para leitura, resposta e moderação;</li>
+<li><code>youtube.upload</code>: envio de vídeos e miniaturas;</li>
+<li><code>youtube.channel-memberships.creator</code>: lista de membros do canal e níveis de assinatura, apenas para leitura;</li>
+<li><code>yt-analytics.readonly</code> e <code>yt-analytics-monetary.readonly</code>: relatórios do YouTube Analytics dos canais autorizados (visualizações, tempo de exibição, público e receita estimada), apenas para leitura.</li>
 </ul>
-<p>A ferramenta não acessa e-mails, contatos, comentários, dados de pagamento nem informações de outras contas ou canais.</p>
+<p>A ferramenta não acessa e-mails, contatos, dados de pagamento nem informações de outras contas ou canais. Comentários e membros são dados de outras pessoas: são lidos só para o titular gerenciar o próprio canal, não são copiados para fora dele, salvo de forma transitória pelo assistente durante a conversa, e nunca são usados para criar perfis.</p>
 
 <h2>Como os dados são usados e compartilhados</h2>
-<p>Os dados são usados apenas para executar o que o titular pede: enviar e atualizar os próprios vídeos, consultar o status deles e organizar playlists. Toda ação de escrita (envio, alteração de metadados, mudança de privacidade, playlist) é identificada antes e só acontece com confirmação expressa do titular. A ferramenta nunca muda a privacidade de um vídeo sem esse pedido.</p>
+<p>Os dados são usados apenas para executar o que o titular pede: enviar e atualizar os próprios vídeos, consultar o status e o desempenho deles, organizar playlists, gerenciar legendas e responder ou moderar comentários. Toda ação de escrita (envio, alteração de metadados, mudança de privacidade, playlist, legenda, resposta ou moderação de comentário) é identificada antes e só acontece com confirmação expressa do titular. A ferramenta nunca muda a privacidade de um vídeo sem esse pedido.</p>
 <p>Compartilhamento: os pedidos e as respostas (por exemplo, título, descrição e status de um vídeo) passam pelo assistente de IA que o titular usa para operar a ferramenta (Claude, da Anthropic) e pela infraestrutura privada do titular, que inclui um túnel da Cloudflare. Os dados não são vendidos, cedidos nem usados para publicidade, criação de perfil ou treinamento de modelos de IA.</p>
 
 <h2>Conteúdo de terceiros, anúncios e cookies</h2>
